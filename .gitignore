@@ -1,0 +1,48 @@
+# OSX
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Android/IntelliJ
+build/
+.idea
+.gradle
+local.properties
+*.iml
+*.hprof
+.cxx/
+*.keystore
+!debug.keystore
+
+# Bundle artifacts
+*.jsbundle
+
+# CocoaPods
+/ios/Pods/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+*.log
+*.tmp
+.temp/
+
+# IDE
+.vscode/
+*.swp
+*.swo
+
+# Testing
+coverage/
+
+# Metro
+.metro-health-check*
+
+# TypeScript
+*.tsbuildinfo
